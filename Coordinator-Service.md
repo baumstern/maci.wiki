@@ -1,5 +1,7 @@
+## What is coordinator service?
 
 
+## How to use coordinator service
 
 Step 1: Fork the repo
 Fork this repository to set your own coordinator service.
@@ -19,4 +21,4 @@ This step will configure coordinator service. Edit the `trigger.toml` file under
 
 
 
- 
+## See Also
