@@ -1,5 +1,17 @@
 ## What is coordinator service?
-TBD
+
+Coordinator service uses GitHub Actions to generate proofs for your MACI deployment.
+
+### Default zkeys
+
+Currently, it uses parameter of `10-2-1-2` with following upperbound:
+
+| Parameter | Value | Description |
+|-----------|-------| ----------- |
+| State tree depth | 10 | Allows 9,765,625 signups. | 
+| Message tree depth | 2 | Allows 25 votes or key-change messages. | 
+| Message batch tree depth | 1 |  Allows 5 messages to be processed per batch. |
+| Vote option tree depth | 2 | Allows 25 vote options. |
 
 ### Supported network
 
