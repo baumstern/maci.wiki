@@ -43,7 +43,7 @@ Create a secrets to protect sensitive data. (See: https://docs.github.com/en/act
 
 #### 3. Write a config to generate proofs
 
-This step will configure coordinator service. Edit the `trigger.toml` file under `input/` directory to have your MACI contract address and `poll id`. Then push your change to GitHub to trigger coordinator service to generate proofs regarding to your submitted config.
+This step will configure coordinator service. Edit the [`trigger.toml`](https://github.com/gurrpi/maci/blob/caas/input/trigger.toml) file under `input/` directory to have your MACI contract address and `poll id`. Then push your change to GitHub to trigger coordinator service to generate proofs regarding to your submitted config.
 
 #### 4. Retrieve generated proof
 <img width="1000" alt="Screen Shot 2022-05-10 at 16 54 55" src="https://user-images.githubusercontent.com/1610146/167578198-ae6e7e5f-4216-4311-8cf6-6495cf3bbb74.png">
