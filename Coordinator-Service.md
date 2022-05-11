@@ -50,6 +50,42 @@ This step will configure coordinator service. Edit the [`trigger.toml`](https://
 
 Check your GitHub Actions run according to your push. You can find the `proofs.tar` file that contains `tally.json` file and proofs files.
 
+### Submit a generated proof to network
+
+You can run `proveOnchain` command by using a generated proof from above steps.
+
+#### 1. Install MACI CLI
+```
+git clone https://github.com/gurrpi/maci
+cd maci
+git checkout caas
+
+npm install
+npm run prepare:proveOnchain
+```
+
+#### 2. Submit a proof
+
+You should provide a variables to submit a proof. `ETH_PRIVATE_KEY` should be what used to create MACI contract. You can get a `ALCHEMY_ARBITRUM_RINKEBY_API_KEY` from [here](https://dashboard.alchemyapi.io).
+```
+ETH_PRIVATE_KEY=<YOUR_PRIVATE_KEY> ALCHEMY_ARBITRUM_RINKEBY_API_KEY=<YOUR_API_KEY> npm run proveOnchain
+```
+
+The output should looks like following logs:
+```
+Submitting proofs of message processing...
+Transaction hash: 0x4d31df6bc6a81c593089030bf751753fe49713bf1fc9e4296f7ecf6c9172d9f1
+Progress: 1 / 1
+All message processing proofs have been submitted.
+
+Submitting proofs of vote tallying...
+Progress: 1 / 1
+Transaction hash: 0x1c5990f85354255c40b77bf856f9c1cf64517fbae3057349574a32cb25cca49e
+All vote tallying proofs have been submitted.
+
+OK
+```
+
 ## See Also
 
 * [Create an Ethereum API Key with Alchemy](https://www.youtube.com/watch?v=tfggWxfG9o0)
