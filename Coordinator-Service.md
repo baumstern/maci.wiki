@@ -2,20 +2,22 @@
 
 Coordinator service uses GitHub Actions to generate proofs for your MACI deployment.
 
-### Default zkeys
-
-Currently, it uses parameter of `10-2-1-2` with following upperbound:
-
-| Parameter | Value | Description |
-|-----------|-------| ----------- |
-| State tree depth | 10 | Allows 9,765,625 signups. | 
-| Message tree depth | 2 | Allows 25 votes or key-change messages. | 
-| Message batch tree depth | 1 |  Allows 5 messages to be processed per batch. |
-| Vote option tree depth | 2 | Allows 25 vote options. |
-
 ### Supported network
 
 * Arbitrum test network
+
+### Supported zkeys
+
+| State tree depth | Message tree depth | Message batch tree depth | Vote option tree depth |
+| --- | --- | --- | ---- |
+| 10 | 2 | 1 | 2 | 
+| 10 | 3 | 1 | 2 | 
+
+
+
+See [this](https://appliedzkp.github.io/maci/circuits.html) for more information about circuit.
+
+
 
 ## How to use coordinator service
 
