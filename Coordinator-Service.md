@@ -62,13 +62,22 @@ git clone https://github.com/gurrpi/maci
 cd maci
 git checkout caas
 
+git clone https://github.com/appliedzkp/maci
+cd maci
+git checkout a069145cc339c92689c3c2793c70b1b93f208572
+
+cd ..
 npm install
 npm run prepare:proveOnchain
 ```
 
-#### 2. Submit a proof
+#### 2. Place a proof files
 
-You should provide a variables to submit a proof. `ETH_PRIVATE_KEY` should be what used to create MACI contract. You can get a `ALCHEMY_ARBITRUM_RINKEBY_API_KEY` from [here](https://dashboard.alchemyapi.io).
+Make sure the proof files generated from above step to reside in `maci/maci/cli/proofs` directory
+
+#### 3. Submit a proof
+
+Before running a submit command, you should provide a variables to submit a proof. `ETH_PRIVATE_KEY` should be what used to create MACI contract. You can get a `ALCHEMY_ARBITRUM_RINKEBY_API_KEY` from [here](https://dashboard.alchemyapi.io).
 ```
 ETH_PRIVATE_KEY=<YOUR_PRIVATE_KEY> ALCHEMY_ARBITRUM_RINKEBY_API_KEY=<YOUR_API_KEY> npm run proveOnchain
 ```
