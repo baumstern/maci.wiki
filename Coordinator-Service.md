@@ -8,10 +8,10 @@ Coordinator service uses GitHub Actions to generate proofs for your MACI deploym
 
 ### Supported zkeys
 
-| State tree depth | Message tree depth | Message batch tree depth | Vote option tree depth |
-| --- | --- | --- | ---- |
-| 10 | 2 | 1 | 2 | 
-| 10 | 3 | 1 | 2 | 
+| | State tree depth | Message tree depth | Message batch tree depth | Vote option tree depth |
+| --- | --- | --- | --- | ---- |
+| Set 1 | 10 | 2 | 1 | 2 | 
+| Set 2 | 10 | 3 | 1 | 2 | 
 
 
 
